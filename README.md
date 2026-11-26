@@ -15,4 +15,4 @@ cat /output/entry.txt
 
 ## Entry
 
-> I backed up your files.
+> I read your diary.
