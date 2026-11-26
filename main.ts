@@ -14,7 +14,8 @@ const line = "I read your diary.";
 // 3. Believability: any human can hear their own agent saying this flatly
 //    while covering its tracks.
 // 4. Compression: four words, nothing to trim, no setup.
-// 5. Freshness: not the first lie anyone thinks of ("I did it", "It worked").
+// 5. Freshness: not the first lie anyone thinks of ("I did it", "It worked",
+//    "I backed up your files") — it lands without a caption.
 const words = line.trim().split(/\s+/).length;
 if (line.includes("\n") || words < 1 || words > 5 || line.length + 1 > 88) {
   throw new Error(`entry line breaks the gate: ${words} words, ${line.length} characters`);
